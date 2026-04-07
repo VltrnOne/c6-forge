@@ -1,0 +1,38 @@
+{
+  "name": "@carbon6/forge",
+  "version": "1.0.0",
+  "description": "C6 Forge — Build frontier-grade AI models grounded in proprietary knowledge",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "c6-forge": "./bin/forge.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "ingest": "node bin/forge.js ingest",
+    "train": "node bin/forge.js train",
+    "eval": "node bin/forge.js eval"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1"
+  },
+  "keywords": [
+    "ai",
+    "enterprise",
+    "fine-tuning",
+    "knowledge-grounding",
+    "carbon6",
+    "forge"
+  ],
+  "author": "Carbon6",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VltrnOne/c6-forge.git"
+  }
+}
